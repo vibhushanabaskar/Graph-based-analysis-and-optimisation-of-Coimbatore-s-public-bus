@@ -1,0 +1,244 @@
+Bus_Number,From,To,Bus_Route,Number_of_buses
+104,Gandhipuram , Kuppichipalayam,"Sivanandha Colony, New Bus Stand, Kavundampalayam, ITI, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",6
+10A,Ukkadam , Somanur,"Town Hall, Railway Station, Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, KMCH, Chinniyampalayam, Neelambur, Thennampalayam, Mathappur",5
+"10A, 39A",Ukkadam , Neelambur,"Town Hall, Railway Station, Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, KMCH, Chinniyampalayam",8
+26,Ukkadam , Veerapandi Pudur,"Gandhipuram, New Bus Stand, Goundampalayam, GN Mills, Thudiyalur, Pannimadai, Chinna Thadagam",6
+16C,Kalapatti , Telungupalayam,"SITRA, PSG Arts, Hopes, Peelamedu, Lakshmi Mills, Railway Station, Govt Hospital, Town Hall, Selvapuram",7
+15K,Gandhipuram , Sugunapuram,"Railway Station, Govt Hospital, Ukkadam, Kuniyamuthur, Milekal",5
+7,Gandhi Park , Gandhi Park,"Town Hall, Puliakulam, KG, Gandhipuram, Vada Kovai, RS Puram",Several
+7C,Gandhi Park , Gandhi Park,"RS Puram, Vada Kovai, Gandhipuram, KG, Puliakulam, Town Hall",Several
+S9A,Ondipudur , Sankara College,"Singanallur, ESI, Hope College, Peelamedu, Lakshmi Mills, Gandhipuram, Ganapathy, Maniyakarampalayam, Udayampalayam",4
+S10,Ondipudur , Udayampalayam,"Singanallur, ESI, Hope College, Peelamedu, Lakshmi Mills, Gandhipuram, Ganapathy",8
+S9A,Ondipudur , Viswapuram,"Singanallur, ESI, Hope College, Peelamedu, Lakshmi Mills, Gandhipuram, Ganapathy, Prozone Mall",5
+113,Ondipudur , Keeranatham,"Singanallur, ESI, Hope College, Peelamedu, Lakshmi Mills, Gandhipuram, Ganapathy, Prozone Mall, Saravanampatti",5
+101B,Gandhipuram , Appachi Gounden Pathi,"Railway Station, Govt Hospital, Ukkadam, Kuniyamuthur, Madukkarai, Palathurai",2
+101,Gandhipuram ,Kumittipathi,"Railway Station, Govt Hospital, Ukkadam, Kuniyamuthur, Madukkarai, Palathurai",5
+98A,Gandhipuram , Vagarayampalayam,"Gandhipuram, Ganapathy, Prozone Mall, Saravanampatti, Kurumbapalayam, Pachapalayam",4
+98,Ukkadam , Senthampalayam,"Gandhipuram, Ganapathy, Prozone Mall, Saravanampatti, Pachapalayam",7
+84D,Gandhipuram , Malumichampatti,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Sundarapuram, Rathinam College, Eachanari, Karpagam College",8
+84E,Gandhipuram , Chettipalayam,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Sundarapuram, Rathinam College, Eachanari, Karpagam College, Malumichampatti",4
+84D,Gandhipuram , Nehru Maha Vidyalaya,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Sundarapuram, Rathinam College, Eachanari, Karpagam College, Malumichampatti",3
+76,Saravana Nagar , Marudhamalai,"Ganapathy, Gandhipuram, Saibaba Colony, PN Pudur, Vadavalli",5
+75,Ukkadam , Irugur,"Town Hall, Govt Hospital, Ramanathapuram, Singanallur, Ondipudur",Several
+74,Gandhipuram , Edayarpalayam,"Lakshmi Mills, Peelamedu, Hopes, ESI, Singanallur, Vellalore",6
+71A,Edayarpalayam , Kurichi,"Kovilmedu, Saibaba Colony, Gandhipuram, Railway Station, Govt Hospital, Ukkadam, Sundarapuram",6
+69B,Gandhipuram , Chinnakuyili,"Lakshmi Mills, Peelamedu, Hopes, ESI, Singanallur, Ondipudur, Pappampatti Pirivu",2
+69,Ukkadam , Peedampalli,"Town Hall, Govt Hospital, Ramanathapuram, Singanallur, Ondipudur, Pattanam",6
+69A,Ukkadam , Pappampatti,"Town Hall, Govt Hospital, Ramanathapuram, Singanallur, Ondipudur, Pattanam, Peedampalli",8
+69B,Gandhipuram , Peedampalli,"Lakshmi Mills, Peelamedu, Hopes, ESI, Singanallur, Ondipudur, Pattanam",6
+65A,Gandhipuram , Sulur,"Lakshmi Mills, Peelamedu, Hopes, ESI, Singanallur, Ondipudur, Pappampatti Pirivu, Kannampalayam",11
+58,Townhall , Narasipuram,"Gandhi Park, Vedapatti, Thondamuthur, Devarayapuram",11
+57A,Ukkadam , Kottaipalayam,"Town Hall, Peelamedu, Cheran Managar, Vilankurichi, Kalapatti, Kovilpalayam",5
+56,Gandhipuram , Booluvampatti,"Railway Station, Govt Hospital, Town Hall, Perur, Mathampatti, Thondamuthur, Thennamanallur",9
+51,Gandhipuram , Kanjikonampalayam,"Railway Station, Govt Hospital, Ukkadam, Karumbukkadai, Podanur, Vellalore",8
+53,Gandhipuram , Srinivasa Nagar,"Railway Station, Govt Hospital, Ukkadam, Karumbukkadai, Podanur",7
+56,Gandhipuram , Jakkirnaickenpalayam,"Railway Station, Govt Hospital, Town Hall, Perur, Mathampatti, Thondamuthur, Thennamanallur",9
+90A,Ukkadam , Somanur,"Town Hall, Govt Hospital, Ramanathapuram, Singanallur, Ondipudur, Sulur, Sulur Aero, Sengathurai",2
+50,Gandhipuram , Sattakkalpudur,"Railway Station, Govt Hospital, Ukkadam, Sundarapuram, Palathurai, Madukkarai Market, Kannamanaickanur",7
+55C,Gandhipuram , Vellalore,"Railway Station, Govt Hospital, Ukkadam, Karumbukkadai, Podanur",12
+30G,Ukkadam , Unjapalayam,"Town Hall, Govt Hospital, Ramanathapuram, Singanallur, Ondipudur, Sulur, Sulur Aero, Sengathurai",2
+30F,Ukkadam , Somanur,"Town Hall, Govt Hospital, Ramanathapuram, Singanallur, Ondipudur, Sulur, Sulur Aero, Karanampettai",5
+30D,Gandhipuram , Somanur,"Lakshmi Mills, Peelamedu, Hopes College, ESI, Singanallur, Ondipudur, Sulur, Mathappur",3
+21A,Gandhipuram , Narasipuram,"Railway Station, Govt Hospital, Town Hall, Gandhi Park, Vedapatti, Thondamuthur, Devarayapuram",Several
+20A,Gandhipuram , Somanur,"Lakshmi Mills, Peelamedu, Hope College, SITRA, KMCH, Neelambur, Kaniyur, Karumathampatti",Several
+19J,Gandhipuram , Kombakadu Pudur,"Lakshmi Mills, Peelamedu, Hope College, ESI, Singanallur, Ondipudur, Sulur, RVS, Sulur Aero, Sengathurai",5
+19E,Ukkadam , Appanaickenpatti Pudur,"Town Hall, Govt Hospital, Ramanathapuram, Singanallur, Ondipudur, Sulur, Kalangal",6
+19D,Gandhipuram , Appanaickenpatti,"Lakshmi Mills, Peelamedu, Hope College, ESI, Singanallur, Ondipudur, Sulur, Kalangal",6
+40A,Gandhipuram , Somanur,"Lakshmi Mills, Peelamedu, Hope College, SITRA, KMCH, Chinniyampalayam, Neelambur, Muthugoundanpudur, Rasipalayam, Madhapur",7
+15B,Gandhipuram , Anjugam Nagar,"Ganapathy, Maniyakarampalayam, Udayampalayam",Several
+14E,Gandhipuram , Sadivayal,"Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Mathampatti, Alandurai, Iruttupallam, Karunya Nagar",4
+14H,Gandhipuram , Madhvarayapuram,"Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Mathampatti, Alandurai, Iruttupallam, Karunya Nagar",2
+14B,TNSTC Railway Station , Perumal Kovil Pathy,"Govt Hospital, Town Hall, Selvapuram, Perur, Mathampatti, Alandurai",6
+14,Gandhipuram , Nathegoundenpudur,"Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Mathampatti, Alandurai",6
+13A,Ukkadam , Kulathur,"Town Hall, Ramanathapuram, Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, KMCH, Chinniyampalayam",3
+94D,Gandhipuram , Kondayampalayam,"Vada Covai, RS Puram, Gandhi Park, Vedapatti, Sundapalayam, Thondamuthur",2
+94C,Gandhipuram , Vellarugampalayam,"Vada Covai, RS Puram, Gandhi Park, Vedapatti, Sundapalayam, Thondamuthur",2
+94B,Gandhipuram , Kuppepalayam,"ada Covai, RS Puram, Gandhi Park, Vedapatti, Sundapalayam, Thondamuthur",2
+2B,Ganapathy , Telungupalayam,"Ganapathy, Gandhipuram, Marakkadai, Town Hall, Selvapuram",7
+1D,Ondipudur , Marudhamalai,"Singanallur, Hopes, Peelamedu, Lakshmi Mills, Gandhipuram, Vada Kovai, Gandhi Park, Agri University, PN Pudur, Bharathiyar University, Law College",2
+1C,Ondipudur , Vadavalli,"Singanallur, Ramanathapuram, Govt Hospital, Railway Station, Poo Market, Paal Company, Agri University",Several
+14A,Gandhipuram , Semmedu,"Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Mathampatti, Alandurai",11
+93,Gandhipuram , Irugur,"Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, CODISSIA, Chinniyampalayam",8
+89B,Ukkadam , Devaiyampalayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Goundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",3
+3K,Gandhipuram , Ellaithottam,"Ganapathy, Police Quarters, Gandhi Managar",8
+3N,Gandhipuram , Arivoli Nagar,"Gandhipuram, Marakkadai, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur, Kovaipudur",9
+3G,Ganapathy , KG Chavadi,"Ganapathy, Marakkadai, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur, Madukkarai",7
+3,Ganapathy , Madukkarai,"Gandhipuram, Marakkadai, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur",Several
+3D,Ganapathy , Kovaipudur,"Gandhipuram, Marakkadai, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur",Several
+S4,TNSTC Uppilipalayam , Mathipalayam,"Sowripalayam, Puliakulam, Town Hall, Selvapuram, Perur, Mathampatti, Sennanur",12
+3S,Gandhipuram , Rottigoundanur,"Marakkadai, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur, Madukkarai, Milekal",6
+3M,TNSTC VG Rao Nagar , Kovaipudur,"Ganapathy, Gandhipuram, Marakkadai, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur",3
+S3A,Gandhipuram , Theethipalayam,"Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Kalampalayam",7
+87,Gandhipuram , Kovilpalayam,"New Bus Stand, Goundampalayam, GN Mills, Thudiyalur, NGGO Colony, Idikarai, Athipalayam",18
+82B,Gandhipuram , Nallagoundenpalayam,"Ganapathy, Prozone Mall, Saravanampatti, Kurumbapalayam, Kovilpalayam",2
+82,Gandhipuram , Kuppepalayam,"Ganapathy, Prozone Mall, Saravanampatti, Kurumbapalayam, Kovilpalayam, Ganeshapuram",3
+81A,Gandhipuram , Ponnegoundenpudur,"Ganapathy, Prozone Mall, Saravanampatti, Kurumbapalayam, Kovilpalayam",3
+81,Gandhipuram , Rayarpalayam,"Ganapathy, Prozone Mall, Saravanampatti, Kurumbapalayam, Kovilpalayam, Ponnegoundenpudur",7
+80,TNSTC Ondipudur , Idayarpalayam,"Singanallur, Hopes, Peelamedu, Lakshmi Mills, Gandhipuram, Railway Station, Govt Hospital, Town Hall, Ukkadam, Karumbukkadai, Kuniyamuthur, Nehru College",7
+77B,Ukkadam , Chandrapuram,"Town Hall, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Pappampatti,Sithanaickenpalayam",4
+77A,Ukkadam , Akkanaickenpalayam,"Town Hall, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Pappampatti. Edayarpalayam",4
+77,Ukkadam , Edayarpalayam,"Town Hall, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Pappampatti",5
+110A,Saibaba Colony , Kurumbapalayam,"Gandhipuram, Railway Station, Govt Hospital, Townhall, Ukkadam, Kuniyamuthur, Milekal, Madukkarai",8
+94A,Gandhipuram , Thondamuthur,"Vada Covai, RS Puram, Gandhi Park, Vedapatti, Sundapalayam",7
+115,TNSTC Gandhipuram , Gandhipuram,"Lakshmi Mills, Peelamedu, Hope College, SITRA, Nehru Nagar, Kalapatti, Saravanampatti, Prozone Mall, Ganapathy",13
+100,Gandhipuram , Cheran Managar,"Ganapathy, Police Quarters, Cheran Managar, Peelamedu, Lakshmi Mills, Gandhipuram",Several
+63B,Gandhipuram , Keeranatham,"Ganapathy, Prozone Mall, Saravanampatti, KGISL",11
+84B,Gandhipuram , Okkilipalayam,"Railway Station, Govt Hospital, Ukkadam, Aathupalam, Sundarapuram, Rathinam College, Eachanari, Karpagam College, Malumichampatti",7
+S25,Gandhipuram , Arivoli Nagar,"Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Sundakkamuthur, Kovaipudur",7
+140,Gandhipuram , Singanallur,"Lakshmi Mills, Peelamedu, Hope College, ESI Hospital",Several
+72A,Ukkadam , Vagarayampalayam,"Town Hall, Railway Station, Lakshmi Mills, Peelamedu, Hope College, SITRA, Chinniyampalayam, Neelambur",6
+71,Gandhipuram , Machampalayam,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Karumbukkadai, Sundarapuram, Rathinam College, Eachanari, Karpagam College",6
+73,Gandhipuram , Chettipalayam,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Karumbukkadai, Sundarapuram, Rathinam College, Eachanari, Karpagam College, Malumichampatti, SNMV College",5
+S17,TNSTC Avarampalayam , Kovaipudur,"Gandhipuram, Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Sundakkamuthur",14
+42A,Ukkadam , Athappagoundenpudur,"Town Hall, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Irugur",8
+41D,Gandhipuram , Sulur,"Peelamedu, Hope College, SITRA, Chinniyampalayam, Neelambur, Muthugoundanpudur",8
+41F,Gandhipuram , Appanaickenpatti,"Peelamedu, Hope College, SITRA, Chinniyampalayam, Neelambur, Muthugoundanpudur, Sulur, Kalangal",3
+41A,Gandhipuram , Kalangal,"Peelamedu, Hope College, SITRA, Chinniyampalayam, Neelambur, Muthugoundanpudur, Sulur",2
+22,TNSTC Sowripalayam , Sugarcane Institute,"Puliakulam, Sungam, Govt Hospital, Poo Market, RS Puram, Agri University, Seeranaickenpalayam",7
+20C,TNSTC SIHS Colony , Poochiyur,"Singanallur, Hope College, Peelamedu, Lakshmi Mills, Gandhipuram, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam",4
+19C,Gandhipuram , Karanampettai,"Lakshmi Mills, Peelamedu, Hope College, Singanallur, Ondipudur, Pappampatti Pirivu, Sulur, RVS College, Sulur Aero",Several
+19B,Ukkadam , Karanampettai,"Town Hall, Railway Station, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Pappampatti Pirivu, Sulur, RVS College, Sulur Aero",Several
+30E,Ukkadam , Selakarachal,"Town Hall, Railway Station, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Pappampatti Pirivu, Sulur, Kalangal, Appanaickenpatti",11
+30,Ukkadam , Kannampalayam,"Town Hall, Railway Station, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Pappampatti Pirivu, Pallapalayam",Several
+24A,Ukkadam , Thennampalayam,"Town Hall, Railway Station, Gandhipuram, Ganapathy, Prozone Mall, Saravanampatti, Vilankurichi, Kalapatti, Serayampalayam, Arasur",6
+24,Ukkadam , Kalapatti,"Town Hall, Railway Station, Gandhipuram, Ganapathy, Prozone Mall, Saravanampatti, Vilankurichi",9
+11C,Railway Station , Chinna Thadagam,"Vadakovai, Saibaba Kovil, Saibaba Colony, Velandipalayam, Kovilmedu, Edayarpalayam, Kanuvai, Pannimadai, Dhaliyur, Madathur",7
+8,Singanallur , Chettipalayam,"Ramanathapuram, Olympus, Sungam, Govt Hospital, Town Hall, Ukkadam, Karumbukkadai, Aathupalam, Kurichi Pirivu, Podanur",Several
+27A,Ukkadam , Idikarai,"Gandhipuram, New Bus Stand, Goundampalayam, GN Mills, Thudiyalur, Athipalayam",8
+36,PN Pudur , Veeriyampalayam,"Saibaba Colony, Gandhipuram, Lakshmi Mills, Peelamedu, PSG Tech, Hopes, PSG Arts, SITRA, Nehru Nagar",5
+35J,Gandhipuram , Karadimadai,"New Bus Stand, Goundampalayam, Anna Nagar, Thondamuthur, Mathampatti, Kuppanur",3
+35,Avarampalayam , Karadimadai,"Railway Station, Govt Hospital, Town Hall, Selvapuram, Perur, Mathampatti, Kuppanur",7
+35A,Gandhipuram , Karadimadai,"Railway Station, Govt Hospital, Town Hall, Vedapatti, Thondamuthur, Mathampatti, Kuppanur",4
+47,Gandhipuram , Seerapalayam,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Aathupalam, Kurichi, Sundarapuram, SIDCO, Rathinam College, Eachanari, Karpagam College, Malumichampatti",7
+66,Gandhipuram , Palathurai,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur, Nehru College, Krishna College, Milekal, Madukkarai, Madukkarai Market",2
+67A,Marudhamalai , Eachanari,"Bharathiyar University, Kalveeramapalayam, Vadavalli, Ajjanur, Vedapatti, Perur, Kovaipudur, Madukkarai, Madukkarai Market",2
+66,Gandhipuram , Pachapalayam,"Railway Station, Govt Hospital, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur, Nehru College, Krishna College, Milekal, Madukkarai, Madukkarai Market",7
+68,Gandhipuram , Cheran Managar,"Womens Polytechnic, Laxmi Mills, Nava India, PSG Tech, Krishnammal College, Fun Mall, Varatharaja Mills",9
+3E,Gandhipuram , Thirumalayampalayam,"Marakkadai, Town Hall, Ukkadam, Kuniyamuthur, Madukkarai, Marappalam",8
+4D,Ukkadam , Press Colony,"Town Hall, Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu",5
+4H,Ukkadam , Kathir Naickenpalayam,"Town Hall, Poo Market, New Bus Stand, Goundampalayam, GN Mills, Thudiyalur, Vadamadurai, Rakkipalayam Pirivu",4
+64D,Gandhipuram , Kembanur,"Railway Station, Town Hall, Gandhi Park, Agri University, Vadavalli, Dheenampalayam, Puthupalayam, Kulathupalayam, Thondamuthur",3
+4N,Anna Nagar , Kurichi Housing Unit,"Edayarpalayam, Goundampalayam, New Bus Stand, Poo Market, Town Hall, Ukkadam, Sundarapuram, Kurichi",7
+4M,Thudiyalur , Nanjundapuram,"GN Mills, Goundampalayam, New Bus Stand, Poo Market, Town Hall, Ukkadam, Karumbukkadai, Aathupalam, Podanur",7
+4J,Thudiyalur , Kovaipudur ,"GN Mills, Goundampalayam, New Bus Stand, Poo Market, Town Hall, Ukkadam, Aathupalam, Kuniyamuthur, Krishna College, VLB College, CBM College",18
+64D,Gandhipuram , Narasipuram,"Railway Station, Town Hall, Gandhi Park, Agri University, Vadavalli, Dheenampalayam, Puthupalayam, Kulathupalayam, Thondamuthur, Devarayapuram",3
+648,Gandhipuram , Kondayampalayam,"Railway Station, Town Hall, Gandhi Park, Agri University, Vadavalli, Dheenampalayam, Puthupalayam, Kulathupalayam, Thondamuthur",7
+62,Ukkadam , Kovilpalayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Goundampalayam, GN Mills, Thudiyalur, NGGO Colony, Idikarai, Athipalayam, Kottaipalayam ",5
+105,Ukkadam , Ayyan Kovil,"Town Hall, Govt Hospital, Sungam, Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Sulur, Kodangipalayam, Saibaba Temple, Ichipatti",4
+26A,Gandhipuram , Anuvavi Subramaniya,"New Bus Stand, Goundampalayam, GN Mills, Thudiyalur, Pannimadai, Thadagam, Periya Thadagam",6
+11A,Gandhipuram , Anuvavi Subramaniya,"Saibaba Kovil, Saibaba Colony, Venkitapuram, Velandipalayam, Kovilmedu, Edayarpalayam, TVS Nagar, Kanuvai, Somayanur, Thadagam, Periya Thadagam",4
+33A,Gandhipuram , Kinathukadavu,"Railway Station, Town Hall, Ukkadam, Sundarapuram, SIDCO, Eachanari, Malumichampatti, Othakalmandapam, Premier Mills",Several
+45G,Gandhipuram , Kovilpalayam,"Ganapathy, Prozone Mall, Saravanampatti, SNS College, Kurumbapalayam, Info Institute of Engineering",9
+96,Gandhipuram , Walayar,"Railway Station, Town Hall, Ukkadam, Kuniyamuthur, Madukkarai, Ettimadai, KG Chavadi",Several
+21,Gandhipuram , Kembanur,"Town Hall, Gandhi Park, Veerakeralam, Vedapatti, Thondamuthur",6
+110B,Singanallur , Kurumbapalayam,"ESI, Ramanathapuram, Sungam, Govt Hospital, Townhall, Ukkadam, Kuniyamuthur, Milekal, Madukkarai",4
+S13,Marudhamalai , ESI Hospital,"Bharathiyar University, Vadavalli, Agri University, PN Pudhur, Gandhi Park, Town Hall, Govt Hospital, Sungam, Ramanathapuram, Puliakulam, Udayampalayam, Sowripalayam",7
+46,Marudhamalai , Podanur ,"Bharathiyar University, Vadavalli, Agri University,Gandhi Park, Town Hall, Ukkadam",7
+S26,Gandhipuram , Nanjundapuram,"Bharathiyar University, Vadavalli, Agri University,Vadakovai, Gandhipuram,Lakshmi Mills, Puliakulam, Ramanathapuram",7
+59,Gandhipuram , Sadivayal,"Railway Station, Town Hall, Selvapuram, Telungupalayam, Perur, Pachapalayam, Kovai Kondattam, Mathampatti, Alandurai, Iruttupallam, Karunya ",Several
+S15,SIHS Colony , Marudhamalai,"Singanallur, Ramanathapuram, Sungam, Govt Hospital, Town Hall, Gandhi Park, Agri University, Vadavalli, Bharathiyar University",5
+44,Ukkadam , Serayampalayam,"Town Hall, Railway Station, Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, KMCH, Nehru Nagar",7
+40,GCT , Serayampalayam,"Saibaba Colony, Gandhipuram, Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, KMCH, Nehru Nagar",7
+41B,Gandhipuram , Kittamapalayam,"Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, KMCH, Goldwins, Chinniyampalayam, Neelambur, Kaniyur, Karumathampatti ",3
+2C,Pachapalayam , Kannappan Nagar,"Perur, Selvapuram, Townhall, Railway Station, Gandhipuram, Ganapathy, Sanganoor",7
+3A,Ganapathy , Madukkarai Market,"Gandhipuram, Marakkadai, Townhall, Ukkadam, Kuniyamuthur, Krishna College, ACC",8
+95,Gandhipuram , Singanallur ,"Lakshmi Mills, Puliakulam, Uppilipalayam, Sowripalayam",Several
+11K,Railway Station , Chinna Thadagam,"Vadakovai, Saibaba Kovil, Saibaba Colony, Velandipalayam, Kovilmedu, Edayarpalayam, Kanuvai, Somayanur",14
+S11,Ondipudur , Kanuvai,"Singanallur, ESI, Hope College, Peelamedu, Gandhipuram, Sivanantha Colony, Saibaba Kovil, Saibaba Colony, Velandipalayam, Kovilmedu, Edayarpalayam",8
+10C,Edayarpalayam , Chinniyampalayam,"Velandipalayam, Kovilmedu, Saibaba Colony, Gandhipuram, Lakshmi Mills, Peelamedu, Hope College, PSG Arts, SITRA, KMCH, Goldwins",13
+48A,Ukkadam , Velanthavalam,"Sundarapuram, RVS College, Eachanari, Madukkarai Market, Palathurai, Kumittipathi",6
+12E,Town Hall , Velanthavalam,"Ukkadam, Sundarapuram, RVS College, Eachanari, Malumichampatti, Othakalmandapam, Arisipalayam, Nachipalayam, Masthigoundanpathi, Kumittipathi",5
+111P,Gandhipuram , Periyanaickenpalayam,"Ganapathy, Prozone Mall, Saravanampatti, KGISL, KCT, Sankara College, SNS College, Vellakinar, Thudiyalur, Narasimhanaickenpalayam",12
+A3,Gandhipuram , Ettimadai ,"Railway Station, Town Hall, Ukkadam, Kuniyamuthur, Krishna College, Madukkarai, Ettimadai, Amrita University ",18
+32F,Gandhipuram , Arivoli Nagar,"New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu",6
+32D,Railway Station , Veerapandi ,"Town Hall, Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu",7
+32,Gandhipuram , Govanur,"New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",Several
+32A,Railway Station , Press Colony,"Town Hall, Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu",7
+32K,Railway Station , Govanur,"own Hall, Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",6
+32H,Ukkadam , Kasthuripalayam ,"Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",5
+32B,Ukkadam , Thirumalai Naicken Palayam,"Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",5
+32N,Ukkadam , Veerapandi Pirivu,"Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",4
+32G,Gandhipuram , Vellamadai,"New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu",7
+102B,Ukkadam , Karamadai,"Poo Market, New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu, Press Colony",7
+102A,Gandhipuram , Karamadai,"New Bus Stand, Kavundampalayam, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu, Press Colony",13
+111A,Gandhipuram , Gandhipuram,"New Bus Stand, Kavundampalayam, Thudiyalur, Vellakinar, SNS College, Sankara College, KCT, KGISL, Saravanampatti, Prozone Mall, Ganapathy",Several
+111,Gandhipuram , Gandhipuram,"Ganapathy, Prozone Mall, Saravanampatti, KGISL, KCT, Sankara College, SNS College, Vellakinar, Thudiyalur, Kavundampalayam, New Bus Stand",Several
+3,Gandhipuram , Madukkarai,Kuniyamuthur,Several
+"3C,3E",Gandhipuram , Thirumalayampalayam,"Kuniyamuthur, Madukkarai, Nehru College",Several
+"3C, 3E, 3S, 101, 101B",Gandhipuram , Nehru College,"Kuniyamuthur, Madukkarai, Thirumalayampalayam",Several
+3S,Gandhipuram , Rottigoundanur,"Kuniyamuthur, Madukkarai, Thirumalayampalayam, Nehru College",Several
+101,Gandhipuram , Kumittipathi ,"Kuniyamuthur, Madukkarai, Palathurai, Thirumalayampalayam, Nehru College",Several
+101B,Gandhipuram , Appachi Gounden Pathi,"Kuniyamuthur, Madukkarai, Palathurai, Thirumalayampalayam, Nehru College, Kumittipathi",Several
+96,Gandhipuram , Walayar,"Railway Station, Town Hall, Ukkadam, Kuniyamuthur, Madukkarai, Ettimadai, KG Chavadi",Several
+"48, 48B",Gandhipuram , Velanthavalam,"Railway Station, Town Hall, Ukkadam, Kuniyamuthur, Madukkarai, Ettimadai, KG Chavadi, Veerappanur, Pichanur",Several
+"2C, 70D,76",Gandhipuram , Kannappa Nagar,Sanganoor,Several
+" S9A, S9B, 86, 86A",Gandhipuram , Chinnavedampatti,Ganapathy,Several
+97,Gandhipuram , Urumandampalayam,Ganapathy,6
+3M,Gandhipuram , VG Rao Nagar,Ganapathy,6
+3M,Gandhipuram , BPC Colony,Ganapathy,2
+2B,Gandhipuram , Ganapathy Housing Unit,Ganapathy,7
+"3K, 12H, 21D",Gandhipuram , Ganapathy Police Quarters,Ganapathy,Several
+15B,Gandhipuram , Anjugam Nagar,"Ganapathy, Maniyakarampalayam",Several
+"15S, 15G/H",Gandhipuram , Sri Guru College,"Ganapathy, Saravanampatti",5
+"63, 63A, 113",Gandhipuram , Keeranatham,"Ganapathy, Saravanampatti",16
+"63A,63B",Gandhipuram , Keeranatham IT Park,"Ganapathy, Saravanampatti",Several
+" 81, 81A",Gandhipuram , Ponnegoundenpudur ,"Ganapathy, Saravanampatti, Kurumbapalayam",11
+98,Gandhipuram , Pachapalayam,"Ganapathy, Saravanampatti, Kurumbapalayam",6
+98A,Gandhipuram , Vagarayampalayam,"Ganapathy, Saravanampatti, Kurumbapalayam, Pachapalayam",6
+"45,82",Gandhipuram , Kattampatti,"Ganapathy, Saravanampatti, Kovilpalayam, Ganeshapuram",Several
+" 45B, 45E",Gandhipuram , Telungupalayam,"Ganapathy, Saravanampatti, Kovilpalayam, Ganeshapuram",Several
+"45C, AR7",Gandhipuram , Kanurpudur,"Ganapathy, Saravanampatti, Kovilpalayam, Ganeshapuram, Kariyampalayam, Annur, Pasur",5
+"45C, AR8",Gandhipuram , Pudhupalayam,"Ganapathy, Saravanampatti, Kovilpalayam, Ganeshapuram, Kariyampalayam, Annur",5
+4K,Ukkadam , Appanaickenpalayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Koundampalayam, G.N. Mills, Thudiyalur",4
+62,Ukkadam , Kovilpalayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Koundampalayam, G.N. Mills, Thudiyalur, NGGO Colony, Idikarai, Athipalayam",5
+4H,Ukkadam , Kurudampalayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Koundampalayam, G.N. Mills, Thudiyalur, K.Vadamadurai, Rakkipalayam",2
+4K,Ukkadam , Therkkuppalayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Koundampalayam, G.N. Mills, Thudiyalur, Narasimhanaickenpalayam",3
+89B,Ukkadam , Devaiyampalayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Koundampalayam, G.N. Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",7
+32H,Ukkadam , Kasthuri Palayam,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Koundampalayam, G.N. Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam",Several
+"4B, 4D",Ukkadam , Press Colony,"Town Hall, Poo Market, Saibaba Kovil, New Bus Stand, Koundampalayam, G.N. Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanaickenpalayam, Veerapandi Pirivu",Several
+13A,Ukkadam , Kulathur ,"Ramanathapuram, Singanallur, ESI, Hope College, SITRA, Chinniyampalayam, Venkitapuram",6
+75,Ukkadam , Irugur ,"Ramanathapuram, Singanallur, Ondipudur",Several
+42A,Ukkadam , Athappagoundenpudur,"Ramanathapuram, Singanallur, Ondipudur, Irugur",Several
+69,Ukkadam , Peedampalli,"Ramanathapuram, Singanallur, Ondipudur, Pattanam",7
+69A,Ukkadam , Pappampatti ,"Ramanathapuram, Singanallur, Ondipudur, Pattanam, Peedampalli",12
+30,Ukkadam , Kannampalayam ,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, Pallapalayam",Several
+"37, 52",Ukkadam , Kallapalayam,"Ramanathapuram, Singanallur, Ondipudur, Pallapalayam, Pappampatti",Several
+37,Ukkadam , Ponnagani ,"Ramanathapuram, Singanallur, Ondipudur, Pallapalayam, Pappampatti",3
+S27,Ukkadam , Sultanpet,"Ramanathapuram, Singanallur, Ondipudur, Pappampatti, SN Palayam",2
+77,Ukkadam , Edayarpalayam,"Ramanathapuram, Singanallur, Ondipudur, Pappampatti",Several
+77A,Ukkadam , Akkanaickenpalayam,"Ramanathapuram, Singanallur, Ondipudur, Pappampatti, Edayarpalayam",5
+77B,Ukkadam , Chandrapuram,"Ramanathapuram, Singanallur, Ondipudur, Pappampatti, Edayarpalayam, Akkanaickenpalayam",4
+48B,Gandhipuram , Velanthavalam,"Railway Station, Town Hall, Ukkadam, Kuniyamuthur, Madukkarai, Ettimadai, KG Chavadi, Veerappanur and Pichanur",14
+96,Gandhipuram , Walayar,"Railway Station, Town Hall, Ukkadam, Kuniyamuthur, Madukkarai, Ettimadai, KG Chavadi",Several
+45C,Gandhipuram , Annur,"Ganapathy, Prozone Mall, Saravanampatti, Kovilpalayam, Ganeshapuram, Kariyampalayam Pirivu",Several
+90A,Ukkadam , Somanur,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Chinniyampalayam, Neelambur, Arasur, Thennampayalm, Kaniyur, Karumathampatti",Several
+10A,Ukkadam , Mathappur,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Chinniyampalayam, Neelambur, Arasur, Thennampayalm, Kaniyur, Karumathampatti, Somanur",6
+41C,Ukkadam , Tamil Nadu College of Engineering,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Chinniyampalayam",2
+44,Ukkadam , Serayampalayam,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Nehru Nagar, Kalapatti",14
+44C,Ukkadam , Vagarayampalayam,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Nehru Nagar, Kalapatti, Serayampalayam",5
+90,Ukkadam , Sellappampalayam,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Chinniyampalayam",3
+39,Ukkadam , Mylampatti,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Chinniyampalayam",8
+39B,Ukkadam , Neelambur,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Chinniyampalayam",9
+44B,Ukkadam , Pachapalayam,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Hopes, SITRA, KMCH, Chinniyampalayam, Arasur",5
+57A,Ukkadam , Kottaipalayam,"Town Hall, Railway Station, Lakshmi Mills, Nava India, Peelamedu, Cheran Ma Nagar, Vilankurichi, Kalapatti, Kurumbapalayam",4
+30E,Ukkadam , Sulur,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College",9
+30E,Ukkadam , Sellakkarichal,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Appanaickenpatti",13
+"30B,30C,30D,30J",Ukkadam , Sulur Aero,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur",Several
+30K,Ukkadam , Ayyan Kovil,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Sulur Aero, Karanampettai, Ichipatti",6
+30A,Ukkadam , Kalangal,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur",8
+19B,Ukkadam , Karanampettai,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Sulur Aero",Several
+19E,Ukkadam , Appanaickenpatti Pudur,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Appanaickenpatti",6
+S27,Ukkadam , Lakshminaickenpalayam,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Appanaickenpatti, Sellakkarichal",1
+30F,Ukkadam , Somanur,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Sulur Aero, Karanampettai",5
+30H,Ukkadam , Somanur,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Mathappur",9
+30G,Ukkadam , Somanur,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Sengathurai",8
+105,Ukkadam , Kodangipalayam,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Sulur Aero, Karanampettai",6
+105B,Ukkadam , Kombakadu Pudur,"Ramanathapuram, Singanallur, Ondipudur, Irugur Pirivu, Pappampatti Pirivu, RVS College, Sulur, Sulur Aero, Karanampettai",1
+124,Gandhipuram , Selvapuram,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam, Pricol, Jothipuram",7
+124C,Gandhipuram , Bharathi Nagar,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam",5
+104,Gandhipuram , Kuppichipalayam,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam",6
+32,Gandhipuram , Govanur,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam",12
+32R,Gandhipuram , Govanur,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam, Pricol, Jothipuram",6
+32G,Gandhipuram , Vellamadai,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam, Veerapandi Pirivu, Veerapandi",12
+27B,Gandhipuram , Press Colony,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam, Veerapandi Pirivu",8
+102A,Gandhipuram , Karamadai,"New Bus Stand (Saibaba Colony), Koundampalayam, GN Mills, Thudiyalur, Narasimhanaickenpalayam, Periyanayakkanpalayam, Veerapandi Pirivu, Press Colony",Several
